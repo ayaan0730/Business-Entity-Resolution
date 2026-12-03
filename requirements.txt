@@ -1,0 +1,6 @@
+# Tested with CPython 3.14 on Windows 11 (12 cores, 32 GB RAM, no GPU). All licences permissive.
+polars==1.44.2        # MIT   - vectorised normalisation, inverted-index joins
+numpy==2.5.3          # BSD
+lightgbm==4.7.0       # MIT   - the matching model (gradient-boosted trees, << 8B parameters)
+rapidfuzz==3.14.6     # MIT   - string similarity features
+anyascii==0.3.3       # ISC   - offline Unicode -> ASCII transliteration table (no geo/business data)

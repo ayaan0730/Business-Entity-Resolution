@@ -1,0 +1,424 @@
+{
+ "cfg": {
+  "k_v1": 30,
+  "k_rare": 20,
+  "k_empty": 5,
+  "prune_p": 0.02,
+  "prune_k": 12,
+  "train_s1": 500000,
+  "n_folds": 3,
+  "seed": 42,
+  "val_n": 200000
+ },
+ "lgb": {
+  "objective": "binary",
+  "learning_rate": 0.2,
+  "num_leaves": 127,
+  "min_data_in_leaf": 50,
+  "feature_fraction": 0.8,
+  "bagging_fraction": 0.8,
+  "bagging_freq": 1,
+  "lambda_l2": 1.0,
+  "max_bin": 255,
+  "verbose": -1,
+  "seed": 42,
+  "num_threads": 12
+ },
+ "use": "p2",
+ "rule": {
+  "kind": "expf",
+  "floor": 0.3,
+  "exclusive": true
+ },
+ "val_f05": 0.9647434251075706,
+ "v1_same_s1": 0.9510317154801835,
+ "oracle_ceiling_pruned": 0.9869169027036472,
+ "pruned_recall": 0.9630324945225831,
+ "pruned_per_s1": 4.054035,
+ "candidate_recall": null,
+ "results": {
+  "p1": {
+   "best_rule": {
+    "kind": "global",
+    "t": 0.7,
+    "exclusive": true
+   },
+   "best_f05": 0.960350822473988,
+   "table": {
+    "global": [
+     0.960350822473988,
+     {
+      "kind": "global",
+      "t": 0.7,
+      "exclusive": true
+     }
+    ],
+    "source_specific": [
+     0.960350822473988,
+     {
+      "kind": "source",
+      "t": 0.7,
+      "t3": 0.7,
+      "exclusive": true
+     }
+    ],
+    "expected_f05": [
+     0.9596085054961697,
+     {
+      "kind": "expf",
+      "floor": 0.4,
+      "exclusive": true
+     }
+    ]
+   },
+   "report": {
+    "macro_f05": 0.960350822473988,
+    "precision_micro": 0.9872678757039358,
+    "recall_micro": 0.9197189897273143,
+    "pred_match_rate": 0.93951,
+    "matches_per_s1": 3.22295,
+    "singleton_f05": 0.9445546339704292,
+    "one_match_f05": 0.8974851574796686,
+    "multi_match_f05": 0.9651963694094591,
+    "countries": {
+     "india": 0.9449566245497277,
+     "us": 0.9706461611698801
+    },
+    "folds": [
+     0.9612736846926486,
+     0.9603848569917992,
+     0.9593924451556158
+    ],
+    "fold_std": 0.0007684008018164478,
+    "fold_min": 0.9593924451556158,
+    "fold_max": 0.9612736846926486,
+    "test_mix_weighted_us_india": 0.9565184254022758
+   }
+  },
+  "p2": {
+   "best_rule": {
+    "kind": "expf",
+    "floor": 0.3,
+    "exclusive": true
+   },
+   "best_f05": 0.9647434251075706,
+   "table": {
+    "global": [
+     0.9639859314472382,
+     {
+      "kind": "global",
+      "t": 0.68,
+      "exclusive": true
+     }
+    ],
+    "source_specific": [
+     0.9640008729723789,
+     {
+      "kind": "source",
+      "t": 0.7,
+      "t3": 0.67,
+      "exclusive": true
+     }
+    ],
+    "expected_f05": [
+     0.9647434251075706,
+     {
+      "kind": "expf",
+      "floor": 0.3,
+      "exclusive": true
+     }
+    ]
+   },
+   "report": {
+    "macro_f05": 0.9647434251075706,
+    "precision_micro": 0.9896809753023104,
+    "recall_micro": 0.9259117948006451,
+    "pred_match_rate": 0.940745,
+    "matches_per_s1": 3.23674,
+    "singleton_f05": 0.9419401370357015,
+    "one_match_f05": 0.8987384139434166,
+    "multi_match_f05": 0.9702184856397099,
+    "countries": {
+     "india": 0.9500160794674731,
+     "us": 0.9745927860292807
+    },
+    "folds": [
+     0.9654320291140934,
+     0.9646567100502087,
+     0.9641406519592756
+    ],
+    "fold_std": 0.0005307322572557573,
+    "fold_min": 0.9641406519592756,
+    "fold_max": 0.9654320291140934,
+    "test_mix_weighted_us_india": 0.9610770414100963
+   }
+  }
+ },
+ "cols1": [
+  "bs",
+  "bs_name",
+  "bs_addr",
+  "bs_cross",
+  "bs_nkeys",
+  "is_s3",
+  "n_ratio",
+  "n_partial",
+  "n_tsort",
+  "n_tset",
+  "n_jw",
+  "n_skel_ratio",
+  "n_skel_tset",
+  "n_skel_partial",
+  "n_compact_ratio",
+  "n_compact_partial",
+  "a_ratio",
+  "a_tset",
+  "a_tsort",
+  "a_partial",
+  "a_words_tset",
+  "a_skel_tset",
+  "n_skel_jac",
+  "n_skel_inter",
+  "n_skel_conf",
+  "a_num_jac",
+  "a_num_inter",
+  "a_num_conf",
+  "a_skel_jac",
+  "a_skel_inter",
+  "n_exact",
+  "n_sorted_eq",
+  "n_skel_eq",
+  "n_legal_both",
+  "n_legal_eq",
+  "n_len_a",
+  "n_len_b",
+  "n_ntok_a",
+  "n_ntok_b",
+  "a_empty_b",
+  "a_len_a",
+  "a_len_b",
+  "a_first_eq",
+  "a_first_conf",
+  "a_postal_eq",
+  "a_postal_conf",
+  "a_nnum_b",
+  "nn_min_lev",
+  "nn_log_gap",
+  "nn_prefix",
+  "nn_suffix",
+  "n_first_eq",
+  "n_last_eq",
+  "n_contained",
+  "n_overlap_min",
+  "in_v1",
+  "sc_rare",
+  "sc_empty",
+  "bs_comb",
+  "c_rank_s1",
+  "c_gap_s1",
+  "c_rel_s1",
+  "c_n_s1",
+  "c_rank_c",
+  "c_gap_c",
+  "c_n_c",
+  "c_tset_rank_s1",
+  "c_atset_rank_s1",
+  "c_tset_gap_c",
+  "c_comb_rank_s1",
+  "c_comb_rel_s1",
+  "c_comb_rank_c",
+  "c_comb_gap_c"
+ ],
+ "cols2": [
+  "bs",
+  "bs_name",
+  "bs_addr",
+  "bs_cross",
+  "bs_nkeys",
+  "is_s3",
+  "n_ratio",
+  "n_partial",
+  "n_tsort",
+  "n_tset",
+  "n_jw",
+  "n_skel_ratio",
+  "n_skel_tset",
+  "n_skel_partial",
+  "n_compact_ratio",
+  "n_compact_partial",
+  "a_ratio",
+  "a_tset",
+  "a_tsort",
+  "a_partial",
+  "a_words_tset",
+  "a_skel_tset",
+  "n_skel_jac",
+  "n_skel_inter",
+  "n_skel_conf",
+  "a_num_jac",
+  "a_num_inter",
+  "a_num_conf",
+  "a_skel_jac",
+  "a_skel_inter",
+  "n_exact",
+  "n_sorted_eq",
+  "n_skel_eq",
+  "n_legal_both",
+  "n_legal_eq",
+  "n_len_a",
+  "n_len_b",
+  "n_ntok_a",
+  "n_ntok_b",
+  "a_empty_b",
+  "a_len_a",
+  "a_len_b",
+  "a_first_eq",
+  "a_first_conf",
+  "a_postal_eq",
+  "a_postal_conf",
+  "a_nnum_b",
+  "nn_min_lev",
+  "nn_log_gap",
+  "nn_prefix",
+  "nn_suffix",
+  "n_first_eq",
+  "n_last_eq",
+  "n_contained",
+  "n_overlap_min",
+  "in_v1",
+  "sc_rare",
+  "sc_empty",
+  "bs_comb",
+  "c_rank_s1",
+  "c_gap_s1",
+  "c_rel_s1",
+  "c_n_s1",
+  "c_rank_c",
+  "c_gap_c",
+  "c_n_c",
+  "c_tset_rank_s1",
+  "c_atset_rank_s1",
+  "c_tset_gap_c",
+  "c_comb_rank_s1",
+  "c_comb_rel_s1",
+  "c_comb_rank_c",
+  "c_comb_gap_c",
+  "s2_rank_s1",
+  "s2_rel_s1",
+  "s2_sum_s1",
+  "s2_cnt_hi_s1",
+  "s2_rank_c",
+  "s2_max_c",
+  "s2_sum_c",
+  "s2_margin_c",
+  "s2_second_s1",
+  "s2_rank_src",
+  "s2_cnt_hi_src",
+  "s2_anc_p",
+  "s2_sib_name",
+  "s2_sib_addr",
+  "p1"
+ ],
+ "top_features_stage2": [
+  [
+   "s2_margin_c",
+   1173433.5959730148
+  ],
+  [
+   "p1",
+   133349.97739171982
+  ],
+  [
+   "s2_max_c",
+   12077.462714672089
+  ],
+  [
+   "s2_sum_c",
+   7590.938403606415
+  ],
+  [
+   "s2_sum_s1",
+   6979.322869777679
+  ],
+  [
+   "sc_empty",
+   5081.71715927124
+  ],
+  [
+   "s2_rank_src",
+   4846.33420419693
+  ],
+  [
+   "s2_second_s1",
+   4797.781689167023
+  ],
+  [
+   "s2_anc_p",
+   3834.6112122535706
+  ],
+  [
+   "s2_sib_addr",
+   3772.4180765151978
+  ],
+  [
+   "a_tset",
+   3311.451072692871
+  ],
+  [
+   "s2_cnt_hi_src",
+   2884.9713563919067
+  ],
+  [
+   "s2_rel_s1",
+   2539.380388736725
+  ],
+  [
+   "c_comb_rank_s1",
+   2314.8408188819885
+  ],
+  [
+   "c_n_c",
+   2092.183129787445
+  ],
+  [
+   "c_atset_rank_s1",
+   1781.4136881828308
+  ],
+  [
+   "c_comb_gap_c",
+   1345.9727292060852
+  ],
+  [
+   "s2_sib_name",
+   1315.8292384147644
+  ],
+  [
+   "a_len_a",
+   1307.3253808021545
+  ],
+  [
+   "a_tsort",
+   1302.7267179489136
+  ],
+  [
+   "c_n_s1",
+   1274.9830169677734
+  ],
+  [
+   "c_gap_s1",
+   1266.6148285865784
+  ],
+  [
+   "n_partial",
+   1266.493543624878
+  ],
+  [
+   "a_words_tset",
+   1177.5723838806152
+  ],
+  [
+   "bs_cross",
+   1173.007137298584
+  ]
+ ]
+}
